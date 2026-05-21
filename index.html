@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Garrett — Python Automation for Content Creators</title>
+<meta name="description" content="I build Python pipelines that turn ideas into captioned short-form videos and upload them to TikTok and YouTube Shorts automatically." />
+<style>
+  :root {
+    --bg: #0d1117;
+    --panel: #161b22;
+    --border: #30363d;
+    --text: #e6edf3;
+    --muted: #8b949e;
+    --accent: #58a6ff;
+    --accent-soft: #1f6feb22;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 80px 24px 64px;
+  }
+  header h1 {
+    font-size: 2.2rem;
+    margin: 0 0 8px;
+    letter-spacing: -0.02em;
+  }
+  header .tagline {
+    color: var(--muted);
+    font-size: 1.1rem;
+    margin: 0 0 32px;
+  }
+  .lede {
+    font-size: 1.05rem;
+    margin: 0 0 16px;
+  }
+  h2 {
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 8px;
+    margin: 48px 0 16px;
+  }
+  .work-item {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 16px 20px;
+    margin-bottom: 12px;
+  }
+  .work-item h3 {
+    margin: 0 0 4px;
+    font-size: 1rem;
+  }
+  .work-item p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+  .work-item a {
+    color: var(--accent);
+    text-decoration: none;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.9rem;
+  }
+  .work-item a:hover { text-decoration: underline; }
+  .tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 8px;
+  }
+  .tech span {
+    background: var(--accent-soft);
+    color: var(--accent);
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .cta {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 24px;
+    margin-top: 16px;
+  }
+  .cta p { margin: 0 0 12px; }
+  .cta a {
+    color: var(--accent);
+    text-decoration: none;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    display: block;
+    margin: 6px 0;
+  }
+  .cta a:hover { text-decoration: underline; }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+    margin-top: 64px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+  }
+  @media (max-width: 480px) {
+    .container { padding: 48px 20px 48px; }
+    header h1 { font-size: 1.7rem; }
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Garrett</h1>
+      <p class="tagline">Python automation for content creators.</p>
+    </header>
+
+    <p class="lede">
+      I build short-form video pipelines that turn ideas — Reddit threads, scripts,
+      news, anything — into captioned vertical videos and upload them to TikTok
+      and YouTube Shorts on autopilot.
+    </p>
+    <p class="lede">
+      If you're spending 30 minutes a day editing the same format over and over,
+      that workflow can usually run unattended in Python for under a week of build time.
+    </p>
+
+    <h2>Recent work</h2>
+
+    <div class="work-item">
+      <h3>short-form-pipeline</h3>
+      <p>End-to-end Reddit → Shorts generator. ElevenLabs narration, Whisper auto-captions, ffmpeg compositing, OAuth upload to YouTube Shorts. Open source.</p>
+      <a href="https://github.com/gbeck00000-coder/short-form-pipeline" target="_blank" rel="noopener">github.com/gbeck00000-coder/short-form-pipeline</a>
+    </div>
+
+    <h2>Tech</h2>
+    <div class="tech">
+      <span>Python 3.10+</span>
+      <span>ffmpeg</span>
+      <span>ElevenLabs</span>
+      <span>Whisper</span>
+      <span>OpenAI API</span>
+      <span>Anthropic API</span>
+      <span>YouTube Data API</span>
+      <span>OAuth</span>
+      <span>Pillow</span>
+      <span>pytest</span>
+    </div>
+
+    <h2>Available for</h2>
+    <div class="cta">
+      <p>One-off builds. Weekly retainers. "Make this manual workflow run by itself" consulting.</p>
+      <p>Reach out with the format you want to automate and I'll send back a 1-page scope within a day.</p>
+      <a href="mailto:gbeck00000@gmail.com">gbeck00000@gmail.com</a>
+      <a href="https://github.com/gbeck00000-coder" target="_blank" rel="noopener">github.com/gbeck00000-coder</a>
+    </div>
+
+    <footer>
+      Built with HTML, served by GitHub Pages.
+    </footer>
+  </div>
+</body>
+</html>
